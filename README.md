@@ -8,6 +8,12 @@ This is what the PCB looks like
 This project is made following this HackClub guide with my own twist added!
 https://advent.hackclub.com/app/mission/3/#overview
 
+Note
+
+Everhyting personal like the whales, my face, data, QR code, and added a functionality with 7.5cm ruller with the mm added (I kept forgetting that 1cm = 10mm) and compass that can create circles from 0.5cm radius up to 7.5cm radius
+
+So this is a personal card that I want to keep inside my wallet so people know what's my blood type and my allergens if worst come to happen
+
 ## Image
 First, I did not knowif this web us AI at first but I use it to convert my pic into a SVG file that can be uploaded to KiCAD
 
